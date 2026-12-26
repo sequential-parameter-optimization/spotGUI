@@ -7,15 +7,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "spotgui"
-version = "1.0.4"
+version = "1.0.5"
 authors = [
   { name="T. Bartz-Beielstein", email="tbb@bartzundbartz.de" }
 ]
-description = "spotgui - GUI for the Sequential Parameter Optimization in Python"
+description = "DEPRECATED: Superseded by spotoptim — Sequential Parameter Optimization Toolbox"
 readme = "README.md"
 license = { text="AGPL-3.0-or-later" }
 requires-python = ">=3.10"
 classifiers = [
+  "Development Status :: 7 - Inactive",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -60,9 +61,11 @@ dependencies = [
 # dynamic = ["version"]
 
 [project.urls]
-"Homepage" = "https://www.spotseven.de"
-Issues = "https://github.com/sequential-parameter-optimization/spotgui/issues"
-Repository = "https://github.com/sequential-parameter-optimization/spotgui"
+Successor = "https://pypi.org/project/spotoptim/"
+Documentation = "https://sequential-parameter-optimization.github.io/spotoptim-cookbook/"
+Homepage = "https://www.spotseven.de"
+Issues = "https://github.com/sequential-parameter-optimization/spotGUI/issues"
+Repository = "https://github.com/sequential-parameter-optimization/spotGUI"
 
 [tool.setuptools]
 include-package-data = true
